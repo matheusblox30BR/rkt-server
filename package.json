@@ -1,0 +1,16 @@
+{
+  "name": "rkt-server",
+  "version": "1.0.0",
+  "description": "rkt-server: servidor multiplayer (WebSocket) do Roube Comida às 03:00 AM",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "license": "MIT"
+}
